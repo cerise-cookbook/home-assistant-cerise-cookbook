@@ -17,5 +17,3 @@ CONNECT_URL = f"{APP_URL}/home-assistant"
 CONF_TOKEN = "token"
 
 UPDATE_INTERVAL = timedelta(seconds=60)
-PAIRING_POLL_SECONDS = 3
-PAIRING_TIMEOUT_SECONDS = 15 * 60

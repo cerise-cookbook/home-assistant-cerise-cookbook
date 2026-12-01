@@ -4,16 +4,20 @@
       "reauth_confirm": {
         "title": "Reconnecter Cerise Cookbook",
         "description": "Home Assistant a été déconnecté dans l’app Cerise. Validez pour obtenir un nouveau code et vous reconnecter."
+      },
+      "approve": {
+        "title": "Connecter Cerise Cookbook",
+        "description": "1. Ouvrez ce lien (sur votre téléphone, c’est très bien) et connectez-vous à Cerise Cookbook, ou créez un compte gratuit :\n[{url}]({url})\n\n2. Vérifiez le code **{code}** et touchez **Connecter**.\n\n3. Revenez ici et touchez **Valider**.\n\nLe code est valable 15 minutes."
       }
-    },
-    "progress": {
-      "wait_for_approval": "Ouvrez ce lien sur votre téléphone ou ordinateur et connectez-vous à Cerise Cookbook (ou créez un compte gratuit) :\n\n[{url}]({url})\n\nVérifiez ensuite le code **{code}** et touchez **Connecter**. Cette fenêtre se termine toute seule. Le code est valable 15 minutes."
     },
     "abort": {
       "cannot_connect": "Impossible de joindre Cerise Cookbook. Vérifiez votre connexion internet et réessayez.",
-      "code_expired": "Le code a expiré avant d’être approuvé. Recommencez pour en obtenir un nouveau.",
       "reauth_successful": "Reconnecté.",
       "already_configured": "Déjà connecté."
+    },
+    "error": {
+      "not_approved": "Pas encore approuvé. Ouvrez le lien, touchez **Connecter** dans Cerise, puis validez à nouveau. (Si plus de 15 minutes ont passé, fermez cette fenêtre et recommencez.)",
+      "cannot_connect": "Impossible de joindre Cerise Cookbook. Vérifiez votre connexion internet et réessayez."
     }
   },
   "entity": {

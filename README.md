@@ -22,7 +22,7 @@ Data refreshes every minute. Cooked recipes and ticked items disappear by themse
 1. In HACS, search for **Cerise Cookbook** and download it. Restart Home Assistant.
    *(Not listed yet? HACS → ⋮ → Custom repositories → add `https://github.com/cerise-cookbook/home-assistant-cerise-cookbook`, type Integration.)*
 2. Go to **Settings → Devices & services → Add integration → Cerise Cookbook**.
-3. Home Assistant shows a code and a link. **Keep that window open**, open the link (on your phone is fine), log in (or create a free account), check the code and tap **Connect**. The Home Assistant window finishes by itself within a few seconds. The code is valid for 15 minutes.
+3. Home Assistant shows a link and a code. Open the link (on your phone is fine), log in (or create a free account), check the code and tap **Connect**. Come back to Home Assistant and tap **Submit**. The code is valid for 15 minutes.
 
 No password goes into Home Assistant: it makes its own secret key, and you approve it in the app, like signing in on a TV.
 
