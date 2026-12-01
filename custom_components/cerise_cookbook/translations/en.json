@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "reauth_confirm": {
+        "title": "Connect Cerise Cookbook again",
+        "description": "Home Assistant was disconnected in the Cerise app. Submit to get a new code and connect again."
+      }
+    },
+    "progress": {
+      "wait_for_approval": "Open this link on your phone or computer and log in to Cerise Cookbook (or create a free account):\n\n[{url}]({url})\n\nThen check the code **{code}** and tap **Connect**. This window finishes by itself. The code works for 15 minutes."
+    },
+    "abort": {
+      "cannot_connect": "Could not reach Cerise Cookbook. Check your internet connection and try again.",
+      "code_expired": "The code expired before it was approved. Start again to get a new one.",
+      "reauth_successful": "Connected again.",
+      "already_configured": "Already connected."
+    }
+  },
+  "entity": {
+    "todo": {
+      "shopping_list": {
+        "name": "Shopping list"
+      }
+    },
+    "calendar": {
+      "meals": {
+        "name": "Meals"
+      }
+    },
+    "sensor": {
+      "tonight": {
+        "name": "Tonight's dinner",
+        "state_attributes": {
+          "tonight": {
+            "name": "Tonight"
+          },
+          "tomorrow": {
+            "name": "Tomorrow"
+          },
+          "options": {
+            "name": "Options"
+          }
+        }
+      },
+      "to_cook": {
+        "name": "Recipes to cook",
+        "state_attributes": {
+          "recipes": {
+            "name": "Recipes"
+          }
+        }
+      }
+    }
+  }
+}

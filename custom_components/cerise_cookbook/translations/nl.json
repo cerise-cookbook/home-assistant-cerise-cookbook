@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "reauth_confirm": {
+        "title": "Cerise Cookbook opnieuw verbinden",
+        "description": "Home Assistant is losgekoppeld in de Cerise-app. Bevestig om een nieuwe code te krijgen en opnieuw te verbinden."
+      }
+    },
+    "progress": {
+      "wait_for_approval": "Open deze link op je telefoon of computer en log in bij Cerise Cookbook (of maak een gratis account):\n\n[{url}]({url})\n\nControleer daarna de code **{code}** en tik op **Verbinden**. Dit venster rondt zelf af. De code werkt 15 minuten."
+    },
+    "abort": {
+      "cannot_connect": "Cerise Cookbook is niet bereikbaar. Controleer je internetverbinding en probeer opnieuw.",
+      "code_expired": "De code is verlopen voordat hij werd goedgekeurd. Begin opnieuw voor een nieuwe code.",
+      "reauth_successful": "Opnieuw verbonden.",
+      "already_configured": "Al verbonden."
+    }
+  },
+  "entity": {
+    "todo": {
+      "shopping_list": {
+        "name": "Boodschappenlijst"
+      }
+    },
+    "calendar": {
+      "meals": {
+        "name": "Maaltijden"
+      }
+    },
+    "sensor": {
+      "tonight": {
+        "name": "Avondeten vandaag",
+        "state_attributes": {
+          "tonight": {
+            "name": "Vanavond"
+          },
+          "tomorrow": {
+            "name": "Morgen"
+          },
+          "options": {
+            "name": "Opties"
+          }
+        }
+      },
+      "to_cook": {
+        "name": "Recepten om te koken",
+        "state_attributes": {
+          "recipes": {
+            "name": "Recepten"
+          }
+        }
+      }
+    }
+  }
+}
