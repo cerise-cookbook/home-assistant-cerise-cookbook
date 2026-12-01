@@ -4,6 +4,8 @@ Your recipes, meal plan and shared family shopping list from [Cerise Cookbook](h
 
 Cerise Cookbook is a free recipes and groceries app for families: save and share recipes, plan what to cook, and keep one shopping list for the whole household. Nothing to host yourself: create an account and you're ready.
 
+🇧🇪 **In Belgium, Cerise also fills your online basket for you.** Send your shopping list or a recipe's ingredients to **Delhaize**, **Albert Heijn** or **Colruyt Collect&Go** from the Cerise app, with this week's promotions shown on your list. Plan dinner, add the ingredients by voice from Home Assistant, and order from the app.
+
 ## What you get
 
 | Entity | What it does |
